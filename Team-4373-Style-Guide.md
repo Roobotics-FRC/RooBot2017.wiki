@@ -20,6 +20,26 @@ Because we must inevitably configure a large number of motors in the drivetrain 
 
 This applies to the instantiation of motor variables, definitions of `set` methods (`setLeft`, `setRight`, etc.), and all other situations where multiple motors are referred to.
 
+## Singletons
+
+If a class is structured as a singleton, it should have a private constructor and an instance that is returned by a specially named method. This method should begin with the word `get`, followed by the name of the class in camel case. An example singleton is shown below:
+
+```java
+public class Climber extends Subsystem {
+    private static Climber climber = null;
+
+    public static Climber getClimber() {
+        climber = climber == null ? new Climber() : climber;
+        return climber;
+    }
+
+    private Climber() {
+        // Do some setup here
+    }
+```
+
+If you're not sure, copy the code above and alter it to fit your class.
+
 ## Git
 
 Git is a vital part of the development workflow. As such, it is imperative that it be maintained in an orderly and logical fashion, as per the following guidelines:
