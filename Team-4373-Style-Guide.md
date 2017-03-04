@@ -19,3 +19,12 @@ Because we must inevitably configure a large number of motors in the drivetrain 
 3. Middle motors (1 then 2)—this only applies to H-drive
 
 This applies to the instantiation of motor variables, definitions of `set` methods (`setLeft`, `setRight`, etc.), and all other situations where multiple motors are referred to.
+
+## Git
+
+Git is a vital part of the development workflow. As such, it is imperative that it be maintained in an orderly and logical fashion, as per the following guidelines:
+
+* All Git commit messages must be in the present tense! This is standard Git convention, anyway. So, `Add Robot drive code` would be an acceptable Git commit message, but `Added drive code` would not.
+* `master` branches should be protected (this is the responsibility of repo admins), especially on any large-scale projects, and certainly on the main robot repository. If you want to merge with `master`, submit a pull request and have a team member *thoroughly* look over your code.
+    * The code review process is a vital part of ensuring that only functional code is merged into `master`. No code should ever be merged into the main branch without thorough vetting from team members and, if necessary, multiple rounds of code review.
+    * The `master` branch should be for competition-ready code **only**. If you are adding functionality that has been tested but the rest of the repository is not ready, use the `development` branch.
