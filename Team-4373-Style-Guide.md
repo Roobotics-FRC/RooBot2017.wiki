@@ -36,6 +36,7 @@ public class Climber extends Subsystem {
     private Climber() {
         // Do some setup here
     }
+}
 ```
 
 If you're not sure, copy the code above and alter it to fit your class.
@@ -47,4 +48,5 @@ Git is a vital part of the development workflow. As such, it is imperative that 
 * All Git commit messages must be in the present tense! This is standard Git convention, anyway. So, `Add Robot drive code` would be an acceptable Git commit message, but `Added drive code` would not.
 * `master` branches should be protected (this is the responsibility of repo admins), especially on any large-scale projects, and certainly on the main robot repository. If you want to merge with `master`, submit a pull request and have a team member *thoroughly* look over your code.
     * The code review process is a vital part of ensuring that only functional code is merged into `master`. No code should ever be merged into the main branch without thorough vetting from team members and, if necessary, multiple rounds of code review.
-    * The `master` branch should be for competition-ready code **only**. If you are adding functionality that has been tested but the rest of the repository is not ready, use the `development` branch.
+* Code from `master` should be used at competition. If hotfixes need to be made to the code during a competition, do so in the `development` branch and deploy from that. After a competition, the final code deployed to the robot should be merged into `master` and released as a new version.
+    * Proper versioning semantics must be followed. Each competition should be a new version number, while any updates to competition code (e.g., making it comply with checkstyle after the fact) should be an incremental update. All version tags should be in the format `vX.X.X`.
